@@ -1,9 +1,9 @@
 name: 刷步数
 
 on:
-  schedule:    
-    - cron: '7 23 * * *'   # 07:07 北京时间，目标 17:00 落地
-    - cron: '5 1 * * *'    # 09:05 北京时间，目标 19:00 落地
+#  schedule:    
+#    - cron: '7 23 * * *'   # 07:07 北京时间，目标 17:00 落地
+#    - cron: '5 1 * * *'    # 09:05 北京时间，目标 19:00 落地
   workflow_dispatch:
 
 concurrency:
